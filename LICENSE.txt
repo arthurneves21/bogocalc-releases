@@ -1,0 +1,45 @@
+BogoCalc
+© 2025-2027 Bogo Master. Todos os direitos reservados.
+
+O BogoCalc (o programa e o código escrito para ele) é de Bogo Master, que assina
+como autor com este nome. É protegido no Brasil pelas leis 9.609/1998 (programas
+de computador) e 9.610/1998 (direitos autorais).
+
+Sem autorização por escrito de Bogo Master não é permitido copiar, vender, alugar,
+distribuir ou publicar o programa ou o código dele, no todo ou em parte, nem tirar
+este aviso. Quem recebeu um código de ativação pode usar o programa no seu
+computador.
+
+
+O QUE É DE OUTROS AUTORES
+
+1. Pangya, o nome, as imagens e os dados do jogo são dos seus donos. O BogoCalc não
+   tem ligação com eles.
+
+2. O .NET e as bibliotecas dele, que vão dentro do exe, são da .NET Foundation e da
+   Microsoft (licença MIT).
+
+3. A conta do voo (src/calc_s8 e src/calc_s4) foi portada da Smart Calculator do
+   projeto SuperSS-Dev, usada com esta licença:
+
+MIT License
+
+Copyright (c) 2021 Acrisio Fragoso Vieira Filho
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
