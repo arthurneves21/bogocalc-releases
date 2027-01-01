@@ -9,3 +9,6 @@
 3. Na primeira vez aparece o **ID da máquina**. Mande esse ID para quem te passou o BogoCalc e digite o código que receber.
 
 Os arquivos daqui são os que o próprio programa usa para se atualizar.
+
+
+© 2025-2027 Bogo Master. Todos os direitos reservados. Veja o [aviso completo](LICENSE.txt).
